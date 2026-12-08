@@ -8,7 +8,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-POLICY = "SG_Residential"
+POLICY = "Residential"
 RULE_TYPES = {
     "DOMAIN-SUFFIX",
     "DOMAIN-KEYWORD",
@@ -125,7 +125,7 @@ def check_shadowrocket():
         if not in_rules or not stripped or stripped.startswith("#"):
             continue
         found = True
-        check_rule(stripped, "SG_Residential")
+        check_rule(stripped, "Residential")
     if not found:
         fail("shadowrocket rules are empty")
 

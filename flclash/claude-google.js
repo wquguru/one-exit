@@ -12,7 +12,7 @@
 // 回滚（中转入口全灭，并且接受 TLS 被掐）：删掉 Dialer-Res 那一组，dialer-proxy 改成 "DIRECT"。
 
 const main = (config) => {
-  const LANDING = "SG_Residential";
+  const LANDING = "Residential";
   const DIALER = "Dialer-Res";
   const FILTER = "(?i)(台湾|台灣|日本|新加坡|美国|美國|韩国|韓國|\\b(TW|JP|SG|US|KR)\\b)";
 
